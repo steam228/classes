@@ -67,7 +67,7 @@ As formas e padrões gerados neste bloco podem servir como ponto de partida para
 
 ## Bloco 2: Computação Física
 
-**Aulas 5–7** · 23 Out, 30 Out, 6 Nov · **Exercício Final** lançado na Aula 8 (13 Nov), entrega até **4 de dezembro (Aula 11)**
+**Aulas 5–7** · 23 Out, 30 Out, 6 Nov · **Exercício Final** lançado na Aula 8 (13 Nov), entrega até **4 de dezembro (Aula 11, inclusive)**
 
 ### Objetivos
 
