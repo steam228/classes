@@ -52,6 +52,8 @@ Demonstração do processo de moldagem em silicone:
 
 ### Processo complexo: Matriz → Madre de Silicone → Moldes de Gesso
 
+https://a360.co/4jA7usv
+
 Demonstração de um fluxo de produção em cadeia, útil quando se pretende replicar o próprio molde:
 
 1. **Matriz** — peça original (pode ser impressa em 3D, maquinada ou modelada à mão)
