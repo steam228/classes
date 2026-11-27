@@ -53,6 +53,25 @@ Em **dupla**, conceber e prototipar um objeto que **sente** o contexto ou o util
 
     Enunciado completo: [Exercício Final de Computação Física](../Enunciado.md)
 
+!!! warning "README do template — disponível a partir de 27 de novembro"
+    O template [arduinoStarterTemplate](https://github.com/steam228/arduinoStarterTemplate) só tem o `README.md` com a estrutura do Exercício Final a partir de **27 de novembro**. Se a dupla criou o repositório antes desta data, o `README.md` do projeto ainda é o antigo:
+
+    1. Descarregar o [README do Exercício Final (ZIP)](attachments/readme-exercicio-final-cf.zip) — também disponível [no template, no GitHub](https://github.com/steam228/arduinoStarterTemplate/blob/main/README.md)
+    2. Descompactar e copiar o `README.md` para a **raiz** da pasta do repositório (a mesma onde estão o `platformio.ini` e a pasta `src/`), substituindo o que lá está; copiar também a pasta `media/`
+    3. No GitHub Desktop: **Commit to main** → **Push origin**
+
+    Só um elemento da dupla faz esta substituição; o outro faz **Fetch origin → Pull origin** para a receber, o que evita conflitos.
+
+!!! tip "O canvas também vai para o README"
+    O [canvas preenchido no Miro](#canvas-para-trabalho-em-dupla) pode e deve fazer parte da documentação — é o mapa do projeto:
+
+    1. No Miro, exportar o canvas como imagem (PNG)
+    2. Guardar o ficheiro com o nome `canvas.png` dentro da pasta **`media/`** do repositório
+    3. No `README.md`, no início da secção **a) Conceito / Motivação**, acrescentar a linha `![Canvas do projeto](media/canvas.png)`
+    4. No GitHub Desktop: **Commit to main** → **Push origin**
+
+    Se o canvas evoluir ao longo do projeto, basta substituir a imagem mantendo o mesmo nome — o GitHub guarda as versões anteriores no histórico.
+
 ---
 
 ## 3. Matriz de trabalho

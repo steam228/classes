@@ -36,6 +36,7 @@ hero_caption: ""
 
 ### Pontos de situação para esta semana
 
+- **README atualizado no template (27 Nov):** quem criou o repositório antes desta data deve substituir o `README.md` e juntar-lhe o canvas — ver as instruções na [Aula 8](aula8.md) (secção 2)
 - **Computação Física:** protótipo a funcionar na breadboard, código comentado no repositório e `README.md` em curso, seguindo a matriz (a–e). Falta uma semana para a entrega
 - **(com)FORMA:** fabrico dos moldes no FabLab (iniciado a 24 Nov) e primeiros testes de vazamento
 
