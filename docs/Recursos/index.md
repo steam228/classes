@@ -27,6 +27,13 @@ hero_caption: ""
 [200CarpDigitalFusion360](200CarpDigitalFusion360.md)
 
 
+## Cerâmica
+
+### Moldes de enchimento com madres impressas em 3D
+
+![](MoldesEnchimento/attachments/hero_moldes.jpg)
+[Guião: do produto à madre impressa em 3D](MoldesEnchimento/index.md) — matriz, molde de gesso, madres impressas, vazamento do gesso e enchimento (com guia em PDF e STL para download)
+
 ## Programação
 
 ### Código Criativo com P5.js

@@ -166,6 +166,19 @@ nav = [
             { "200 - Carpintaria Digital" = "Recursos/200CarpDigitalFusion360.md" },
         ] },
 
+        { "Cerâmica · Moldes de Enchimento" = [
+            "Recursos/MoldesEnchimento/index.md",
+            { "01 - O produto" = "Recursos/MoldesEnchimento/01-produto.md" },
+            { "02 - A matriz" = "Recursos/MoldesEnchimento/02-matriz.md" },
+            { "03 - O molde de gesso" = "Recursos/MoldesEnchimento/03-molde-gesso.md" },
+            { "04 - As madres" = "Recursos/MoldesEnchimento/04-madres.md" },
+            { "05 - Impressão 3D" = "Recursos/MoldesEnchimento/05-impressao.md" },
+            { "06 - Vazar o gesso" = "Recursos/MoldesEnchimento/06-vazar-gesso.md" },
+            { "07 - O enchimento" = "Recursos/MoldesEnchimento/07-enchimento.md" },
+            { "08 - Problemas e fontes" = "Recursos/MoldesEnchimento/08-problemas.md" },
+            { "Downloads" = "Recursos/MoldesEnchimento/09-downloads.md" },
+        ] },
+
         { "Markdown" = "Recursos/markdown.md" },
 
         { "Diário de Experiências com AI" = "Recursos/AI_exps.md" },

@@ -21,6 +21,10 @@ Bem-vindo à documentação do módulo de Design de Produto e Interação I (Pro
 - [Calendário](Calendario.md)
 - [Enunciado do Projeto](Enunciado.md)
 
+## Recursos
+
+- [Guião · Moldes de enchimento com madres impressas em 3D](../Recursos/MoldesEnchimento/index.md): do produto ao molde de gesso e ao enchimento, com guia em PDF e STL para download
+
 ## Programa
 
 - Desenho assistido por computador — Introdução ao desenho paramétrico
